@@ -348,6 +348,22 @@ a:hover {
    Projects
    ======================================== */
 
+.projects-category {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 24px;
+    margin-top: 48px;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+}
+
+.projects-category:first-of-type {
+    margin-top: 0;
+}
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -563,7 +579,14 @@ a:hover {
 .contact-text {
     color: var(--text-secondary);
     font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.contact-location {
+    color: var(--text-muted);
+    font-size: 0.9rem;
     margin-bottom: 32px;
+    font-family: var(--font-mono);
 }
 
 .contact-links {
